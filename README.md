@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeList) · [Report an issue](https://github.com/FadingBlade/BladeList/issues)
-
-</div>
-
----
-
 Local terminal to-do list.
 ## Install
 **Linux / macOS:**
