@@ -10,7 +10,7 @@
 
 ---
 
-An offline-first terminal task manager with priorities, due dates, tags, search, statistics, and export.
+AAn offline-first terminal task manager with priorities, due dates, tags, search, statistics, and export.
 
 ---
 
@@ -57,6 +57,8 @@ todo                               show all commands
 **Windows:** Delete `%USERPROFILE%\.BladeList` and remove it from PATH in System Settings.
 
 (Or just run `todo uninstall`)
+
+---
 
 ---
 
