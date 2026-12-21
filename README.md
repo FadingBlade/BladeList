@@ -1,4 +1,4 @@
-# BladeList
+# Blade List
 
 <div align="center">
 
@@ -10,17 +10,7 @@
 
 ---
 
-Local terminal to-do list.
-## Install
-**Linux / macOS:**
-```sh
-curl -fsSL https://raw.githubusercontent.com/FadingBlade/BladeList/main/install.sh | sh
-```
-**Windows PowerShell:**
-```powershell
-irm https://raw.githubusercontent.com/FadingBlade/BladeList/main/install.ps1 | iex
-```
-The installer detects your OS and installs Python if needed and adds the `todo` command to your PATH.
+An offline-first terminal task manager with priorities, due dates, tags, search, statistics, and export.
 
 ---
 
@@ -68,17 +58,9 @@ todo                               show all commands
 
 (Or just run `todo uninstall`)
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 
