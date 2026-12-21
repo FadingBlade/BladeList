@@ -1,4 +1,4 @@
-# Blade List
+# BladeList
 
 <div align="center">
 
@@ -10,9 +10,7 @@
 
 ---
 
-AAn offline-first terminal task manager with priorities, due dates, tags, search, statistics, and export.
-
----
+An offline-first terminal task manager with priorities, due dates, tags, search, statistics, and export.
 
 ## Commands
 ```
@@ -66,10 +64,12 @@ todo                               show all commands
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
