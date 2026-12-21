@@ -66,13 +66,9 @@ todo                               show all commands
 
 ---
 
-<div align="center">
 
-**FADINGBLADE · SOFTWARE**
 
-[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
+---
 
 ---
 
