@@ -1,4 +1,15 @@
 # BladeList
+
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeList) · [Report an issue](https://github.com/FadingBlade/BladeList/issues)
+
+</div>
+
+---
+
 Local terminal to-do list.
 ## Install
 **Linux / macOS:**
@@ -56,3 +67,14 @@ todo                               show all commands
 **Windows:** Delete `%USERPROFILE%\.BladeList` and remove it from PATH in System Settings.
 
 (Or just run `todo uninstall`)
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
